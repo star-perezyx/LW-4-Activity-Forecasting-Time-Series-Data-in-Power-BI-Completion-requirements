@@ -1,3 +1,3 @@
 # LW-4-Activity-Forecasting-Time-Series-Data-in-Power-BI-Completion-requirements
 
-# Google Slides Link: <a href="https://docs.google.com/presentation/d/1XLMnFtDdzUQ9zAHRs85hdfGNjr_hRF4ASZnaT8JS2ic/edit?usp=sharing"> Click Here</a>!
+# LW4 Files Link: <a href="https://drive.google.com/file/d/1TE2LQ5gkZBUJL_vwcm6uJwMUeJL1jZS2/view?usp=drive_link"> Click Here</a>!
